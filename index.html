@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAZIA · Joyería</title>
+<meta name="claude:search" content="Sitio de la joyería GRAZIA: colección de collares, pulseras, aretes y anillos con foto, número y precio, filtros y búsqueda, y un pedido que se arma en la página y se envía por WhatsApp. Portada con el video de la marca, pasos para comprar, envíos a todo México y contacto. Estilo boutique en rosa palo, ciruela y dorado.">
+<meta name="description" content="GRAZIA · Joyería. Collares, pulseras, aretes y anillos desde $100. Pide por WhatsApp. Envíos a toda la República.">
+<meta property="og:title" content="GRAZIA · Joyería">
+<meta property="og:description" content="Regala algo que brille esta Navidad. Piezas desde $100 · Envíos a toda la República.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a1517">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion, hushed and elegant: the house of a small jewellery brand at Christmas
+   IDEA a boutique's printed lookbook: wordmark, the season's film, then every piece priced on its card
+   PICTURE the brand reel playing in a tall frame beside two hero pieces; below, the full priced collection
+   COLOUR blush ground, plum-cocoa ink and bands, antique gold for the wordmark and prices, plum for actions
+   TYPE Cormorant Garamond display + Jost text
+   LAYOUT laptop: wordmark and offer left, reel and pieces right; phone: wordmark, reel, buttons, then 2-column grid */
+:root{color-scheme:light dark;--bg:light-dark(#f6e7e3,#1b1113);--card:light-dark(#fffaf8,#261a1c);--ink:light-dark(#2a1517,#f3e4df);--mut:light-dark(#7a5a5d,#b99a9c);--gold:light-dark(#9a6d1c,#d8b062);--act:light-dark(#7d2440,#e07a96);--line:light-dark(#e6cfc9,#3a2a2d);--band:#2a1517;--bandInk:#f3e4df;--bandGold:#d8b062}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--act);white-space:nowrap}
+.btn.pri{background:var(--act);color:#fff}.btn.sec{color:var(--act);background:transparent}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:var(--bandInk);padding-block:9px;font-size:14px;text-align:center}
+.top b{color:var(--bandGold);font-weight:500}
+.nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.logo{font:600 28px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.32em;color:var(--gold);text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:22px;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.nav .btn{height:40px;padding:0 16px;font-size:14px}
+@media(max-width:760px){.nav nav{display:none}}
+</style>
+<div class="top band">Regala algo que brille esta Navidad · <b>Envíos a toda la República</b></div>
+<header class="nav band"><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="GRAZIA, inicio">GRAZIA</a>
+  <nav aria-label="Secciones"><a href="#coleccion">Colección</a><a href="#comprar">Cómo comprar</a><a href="#envios">Envíos</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn pri wa" href="https://wa.me/5219991043313" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<style>
+.hero{padding-block:clamp(32px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:'t s' 'b s';column-gap:clamp(24px,5vw,64px);row-gap:0;align-items:center}
+.hero .t{grid-area:t;align-self:end}.hero .b{grid-area:b;align-self:start}.hero .show{grid-area:s}
+.hero h1{margin:0;font:600 clamp(56px,7.2vw,104px)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:.14em;color:var(--gold)}
+.hero .kind{font:500 italic clamp(24px,3vw,34px)/1.2 "Cormorant Garamond",Georgia,serif;margin:10px 0 0}
+.hero p.lead{font-size:18px;max-width:46ch;margin:22px 0 0;color:var(--mut)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:26px 0 0;padding:0;list-style:none}
+.facts li{display:flex;flex-direction:column}
+.facts b{font:600 34px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);white-space:nowrap}
+.facts span{font-size:14px;color:var(--mut)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.show{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:14px;align-items:center}
+.reel{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#120a0c;box-shadow:0 20px 50px -20px rgba(42,21,23,.55)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel button{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,10,12,.6);color:#fff;font-size:15px}
+.stack{display:grid;gap:14px}
+.stack img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:'t' 's' 'b';row-gap:22px}.show{max-width:520px}}
+@media(max-width:600px){.hero h1{letter-spacing:.12em}.show{grid-template-columns:minmax(0,1fr) minmax(0,.7fr)}.facts{gap:10px 20px}.facts b{font-size:28px}.hero p.lead{margin-top:0}}
+</style>
+<section class="hero band" id="inicio"><div class="wrap">
+  <div class="t">
+    <h1>GRAZIA</h1>
+    <p class="kind">Joyería para regalar y para quedarte</p>
+  </div>
+  <div class="b">
+    <p class="lead">Ya regresamos, y gracias por elegirnos siempre. Collares, pulseras, aretes y anillos en dorado, plateado y perla. Cada pieza es única.</p>
+    <ul class="facts">
+      <li><b id="fCount">89</b><span>piezas en la colección</span></li>
+      <li><b id="fMin">$100</b><span>precio desde</span></li>
+      <li><b>32</b><span>estados con envío</span></li>
+    </ul>
+    <div class="ctas"><a class="btn pri" href="#coleccion">Ver la colección</a><a class="btn sec wa" href="https://wa.me/5219991043313" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+  </div>
+  <div class="show">
+    <div class="reel"><video id="reel" src="reel.mp4" poster="reel.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de la colección GRAZIA"></video><button id="pp" aria-label="Pausar video">❚❚</button></div>
+    <div class="stack"><img src="img/18.jpg" alt="Collar con dije de rosa"><img src="img/36.jpg" alt="Aretes dorados"></div>
+  </div>
+</div></section>
+
+<style>
+.tools{position:sticky;top:62px;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line);padding-block:12px}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;height:40px;font-size:15px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip small{opacity:.65;margin-left:4px}
+.find{display:flex;gap:8px;flex:1 1 300px}
+.find input,.find select{height:40px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 12px;font:16px Jost,sans-serif}
+.find input{flex:1}
+.sec-h{padding-top:clamp(36px,5vw,64px);padding-bottom:18px}
+.sec-h h2{font:600 clamp(36px,5vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0}
+.sec-h p{color:var(--mut);margin:8px 0 0;max-width:62ch}
+.sec-h p.note{color:var(--ink);border-left:2px solid var(--gold);padding-left:12px}
+.coll{padding-block:24px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px 18px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ph{display:block;width:100%;aspect-ratio:4/5;border:0;padding:0;background:var(--line);position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .no{position:absolute;left:10px;top:10px;background:rgba(20,10,12,.72);color:#f3e4df;font-size:13px;padding:2px 9px;border-radius:999px}
+.ph .st{position:absolute;right:10px;top:10px;background:var(--ink);color:var(--bg);font-size:13px;padding:2px 9px;border-radius:999px}
+.card.out .ph img{filter:grayscale(1);opacity:.55}
+.info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cat,.tone{font-size:13px;color:var(--mut)}.tone{font-size:14px}
+.name{font:600 19px/1.2 "Cormorant Garamond",Georgia,serif;margin:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px}
+.price{font:600 22px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);white-space:nowrap}
+.price.ask{font:500 14px Jost,sans-serif;color:var(--mut)}
+.add{height:40px;min-width:44px;border-radius:999px;border:1px solid var(--act);background:transparent;color:var(--act);padding:0 14px;font-size:14px;font-weight:500;white-space:nowrap}
+.add.on{background:var(--act);color:#fff}
+.tag{font-size:13px;font-weight:600;color:var(--mut);white-space:nowrap}
+.empty{padding:60px 0;text-align:center;color:var(--mut)}
+@media(max-width:600px){.info{padding:10px}.name{font-size:17px}.price{font-size:20px}.add{padding:0 10px}}
+</style>
+<section id="coleccion">
+  <div class="sec-h band"><div class="wrap">
+    <h2>La colección</h2>
+    <p>Toca una foto para verla en grande. Agrega lo que te guste y al final mándanos tu pedido por WhatsApp con un toque.</p>
+    <p class="note">Cada pieza es única. Antes de que pagues te confirmamos que siga disponible.</p>
+  </div></div>
+  <nav class="tools band" aria-label="Filtros"><div class="wrap">
+    <div class="chips" id="chips"></div>
+    <div class="find">
+      <input id="q" type="search" placeholder="Buscar: perla, letra, dorado…" aria-label="Buscar">
+      <select id="sort" aria-label="Ordenar"><option value="code">Por número</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select>
+    </div>
+  </div></nav>
+  <div class="coll band"><div class="wrap">
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="empty" id="empty" hidden>No encontramos piezas con esa búsqueda.</p>
+  </div></div>
+</section>
+
+<style>
+.how{background:var(--band);color:var(--bandInk);padding-block:clamp(40px,6vw,80px)}
+.how h2{font:600 clamp(36px,5vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0 0 28px;color:var(--bandGold)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none}
+.steps li{border-top:1px solid rgba(216,176,98,.5);padding-top:16px}
+.steps b{display:block;font:600 26px/1.15 "Cormorant Garamond",Georgia,serif;margin-bottom:6px}
+.steps span{color:#d9c3bf}
+.ship{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:44px;padding-top:36px;border-top:1px solid rgba(243,228,223,.15)}
+.ship h3{font:600 32px/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 8px;color:var(--bandGold)}
+.ship p{margin:0;color:#d9c3bf}
+@media(max-width:760px){.steps,.ship{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how band" id="comprar"><div class="wrap">
+  <h2>Cómo comprar</h2>
+  <ol class="steps">
+    <li><b>Elige tus piezas</b><span>Dale "Agregar" a lo que te guste en la colección. Puedes filtrar por tipo o buscar.</span></li>
+    <li><b>Mándanos tu pedido</b><span>Toca "Enviar por WhatsApp": el mensaje ya va escrito con tus piezas y el total.</span></li>
+    <li><b>Confirmamos y te lo enviamos</b><span>Te confirmamos disponibilidad y el costo de envío; pagas y sale tu paquete.</span></li>
+  </ol>
+  <div class="ship" id="envios">
+    <div><h3>Envíos a toda la República</h3><p>Mandamos a cualquier estado de México. El costo del envío se cotiza según tu código postal al confirmar tu pedido.</p></div>
+    <div><h3>Ideal para regalar</h3><p>Piezas desde $100 para Navidad, intercambios y detalles. Si buscas algo en particular, escríbenos y te ayudamos a elegir.</p></div>
+  </div>
+</div></section>
+
+<style>
+.foot{padding-block:clamp(40px,6vw,72px) 110px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+.foot .logo{font-size:44px;display:block;margin-bottom:10px}
+.foot p{margin:0;color:var(--mut)}
+.foot .c{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.foot .num{font:600 26px/1 "Cormorant Garamond",Georgia,serif;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.foot small{display:block;margin-top:28px;color:var(--mut);font-size:13px;grid-column:1/-1}
+@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="foot band" id="contacto"><div class="wrap">
+  <div><span class="logo">GRAZIA</span><p>Joyería · Collares, pulseras, aretes y anillos.</p></div>
+  <div class="c"><span class="cat">Pedidos y dudas por WhatsApp</span><a class="num" href="https://wa.me/5219991043313" target="_blank" rel="noopener">+52 1 999 104 3313</a><a class="btn pri" href="https://wa.me/5219991043313" target="_blank" rel="noopener">Escríbenos</a></div>
+  <small>© <span id="yr">2026</span> GRAZIA · Precios en pesos mexicanos (MXN).</small>
+</div></footer>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--band);color:var(--bandInk);padding-block:12px calc(12px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+.bar.show{transform:none}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar b{color:var(--bandGold);font-weight:600}
+.bar button{height:44px;border-radius:999px;border:0;background:var(--bandGold);color:#2a1517;padding:0 20px;font-weight:600}
+dialog{border:0;border-radius:18px;padding:0;background:var(--card);color:var(--ink);width:min(560px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(20,10,12,.6)}
+.dl{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px}
+.dl h2{font:600 30px/1.05 "Cormorant Garamond",Georgia,serif;margin:0}
+.x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,10,12,.6);color:#fff;font-size:22px}
+.big img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+.li{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-block:8px}
+.li img{width:52px;height:65px;object-fit:cover;border-radius:8px;flex:none}
+.li div{flex:1;font-size:15px;line-height:1.3}
+.li .p{white-space:nowrap;color:var(--gold);font-weight:600}
+.li button{border:0;background:none;color:var(--mut);width:44px;height:44px;font-size:20px}
+.tot{display:flex;justify-content:space-between;font-size:18px}.tot b{color:var(--gold)}
+textarea{width:100%;min-height:130px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:15px/1.45 Jost,sans-serif;padding:10px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.acts .btn{flex:1 1 180px}
+.hint{font-size:14px;color:var(--mut);margin:0}
+</style>
+<div class="bar band" id="bar"><div class="wrap">
+  <span>Tu pedido: <b id="bN">0</b> piezas · <b id="bT">$0</b></span>
+  <button id="openBag">Ver pedido</button>
+</div></div>
+
+<dialog id="zoom" aria-label="Pieza"><button class="x" data-close aria-label="Cerrar">×</button><div class="big"><img id="zImg" alt=""></div><div class="dl"><span class="cat" id="zCat"></span><h2 id="zName"></h2><span class="tone" id="zTone"></span><div class="row"><span class="price" id="zPrice"></span><button class="add" id="zAdd"></button></div></div></dialog>
+
+<dialog id="bag" aria-label="Tu pedido"><div class="dl" style="position:relative">
+  <button class="x" data-close aria-label="Cerrar" style="background:var(--line);color:var(--ink)">×</button>
+  <h2>Tu pedido</h2>
+  <div id="bList"></div>
+  <div class="tot"><span>Total</span><b id="bTot">$0</b></div>
+  <p class="hint">Este es el mensaje de tu pedido; puedes editarlo. Te confirmamos que tus piezas sigan disponibles antes de que pagues y, si alguna ya se vendió, te proponemos otra.</p>
+  <textarea id="msg" aria-label="Mensaje del pedido"></textarea>
+  <div class="acts"><a class="btn pri" id="wa" href="https://wa.me/5219991043313" target="_blank" rel="noopener">Enviar por WhatsApp</a><button class="btn sec" id="copy">Copiar mensaje</button></div>
+  <p class="hint" id="copied" hidden>Copiado. Pégalo en WhatsApp o en nuestro DM.</p>
+  <p class="hint">El envío se cotiza según tu código postal al confirmar tu pedido.</p>
+</div></dialog>
+
+<script>
+{
+const WHATSAPP = '5219991043313';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => '$' + Number(n).toLocaleString('es-MX');
+const CATS = [['Todo','Todo'],['Collar','Collares'],['Pulsera','Pulseras'],['Arete','Aretes'],['Anillo','Anillos']];
+let P = [], cat = 'Todo', bag = [];
+try { bag = JSON.parse(localStorage.getItem('grazia-bag') || '[]'); } catch (e) {}
+const save = () => { try { localStorage.setItem('grazia-bag', JSON.stringify(bag)); } catch (e) {} };
+const label = p => p.code === '' ? 'Sin número' : '#' + p.code;
+const byId = id => P.find(p => p.id === id);
+const waLink = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+$('yr').textContent = new Date().getFullYear();
+for (const a of document.querySelectorAll('a.wa')) a.href = waLink('Hola GRAZIA! Vi su página y me interesa una pieza.');
+
+function chips() {
+  $('chips').innerHTML = CATS.map(([k, l]) => `<button class="chip" data-c="${k}" aria-pressed="${k === cat}">${l}<small>${k === 'Todo' ? P.length : P.filter(p => p.cat === k).length}</small></button>`).join('');
+}
+function render() {
+  const q = $('q').value.trim().toLowerCase(), s = $('sort').value;
+  let L = P.filter(p => (cat === 'Todo' || p.cat === cat) && (!q || (p.name + ' ' + p.tone + ' ' + p.cat + ' ' + p.code).toLowerCase().includes(q)));
+  if (s !== 'code') L = L.slice().sort((a, b) => ((a.price ?? 1e9) - (b.price ?? 1e9)) * (s === 'asc' ? 1 : -1));
+  $('grid').innerHTML = L.map(p => `<article class="card${p.status ? ' out' : ''}">
+    <button class="ph" data-z="${esc(p.id)}" aria-label="Ver ${esc(p.name)}"><img loading="lazy" src="img/${esc(p.id)}.jpg" alt="${esc(p.name)}"><span class="no">${esc(label(p))}</span>${p.status ? `<span class="st">${esc(p.status)}</span>` : ''}</button>
+    <div class="info"><span class="cat">${esc(p.cat)}</span><h3 class="name">${esc(p.name)}</h3><span class="tone">${esc(p.tone)}</span>
+    <div class="row">${p.price ? `<span class="price">${money(p.price)}</span>` : `<span class="price ask">Precio por WhatsApp</span>`}
+    ${p.status ? `<span class="tag">${esc(p.status)}</span>` : `<button class="add${bag.includes(p.id) ? ' on' : ''}" data-a="${esc(p.id)}">${bag.includes(p.id) ? '✓ En pedido' : 'Agregar'}</button>`}</div></div></article>`).join('');
+  $('empty').hidden = L.length > 0;
+}
+function totals() {
+  const items = bag.map(byId).filter(Boolean);
+  const t = items.reduce((s, p) => s + (p.price || 0), 0);
+  $('bN').textContent = items.length; $('bT').textContent = money(t);
+  $('bar').classList.toggle('show', items.length > 0);
+  return [items, t];
+}
+function toggle(id) {
+  bag = bag.includes(id) ? bag.filter(x => x !== id) : [...bag, id];
+  save(); render(); totals();
+  if ($('zoom').open) zoom(id);
+  if ($('bag').open) openBag();
+}
+function zoom(id) {
+  const p = byId(id); if (!p) return;
+  $('zImg').src = `img/${p.id}.jpg`; $('zImg').alt = p.name;
+  $('zCat').textContent = `${p.cat} · ${label(p)}`; $('zName').textContent = p.name; $('zTone').textContent = p.tone;
+  $('zPrice').textContent = (p.price ? money(p.price) : 'Precio por WhatsApp') + (p.status ? ' · ' + p.status : '');
+  const on = bag.includes(p.id);
+  $('zAdd').textContent = on ? '✓ En pedido' : 'Agregar al pedido'; $('zAdd').className = 'add' + (on ? ' on' : ''); $('zAdd').dataset.a = p.id;
+  $('zAdd').hidden = !!p.status;
+  if (!$('zoom').open) $('zoom').showModal();
+}
+function openBag() {
+  const [items, t] = totals();
+  $('bList').innerHTML = items.length ? items.map(p => `<div class="li"><img src="img/${esc(p.id)}.jpg" alt=""><div>${esc(p.name)}<br><span class="cat">${esc(label(p))} · ${esc(p.tone)}</span></div><span class="p">${p.price ? money(p.price) : 'Por cotizar'}</span><button data-r="${esc(p.id)}" aria-label="Quitar">×</button></div>`).join('') : '<p class="hint">Aún no agregas piezas.</p>';
+  $('bTot').textContent = money(t) + (items.some(p => !p.price) ? ' + piezas por cotizar' : '');
+  const m = 'Hola GRAZIA! ¿Siguen disponibles estas piezas? Me interesa pedir:\n' + items.map(p => `• ${label(p)} ${p.name} (${p.tone}) – ${p.price ? money(p.price) : 'precio?'}`).join('\n') + `\nTotal: ${money(t)}\n\nEnvío a (ciudad y C.P.): `;
+  $('msg').value = m; $('wa').href = waLink(m);
+  $('copied').hidden = true;
+  if (!$('bag').open) $('bag').showModal();
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,a'); if (!t) { if (e.target.tagName === 'DIALOG') e.target.close(); return; }
+  if (t.dataset.c) { cat = t.dataset.c; chips(); render(); }
+  else if (t.dataset.a) toggle(t.dataset.a);
+  else if (t.dataset.z) zoom(t.dataset.z);
+  else if (t.dataset.r) toggle(t.dataset.r);
+  else if (t.hasAttribute('data-close')) t.closest('dialog').close();
+  else if (t.id === 'openBag') openBag();
+  else if (t.id === 'pp') { const v = $('reel'); if (v.paused) { v.play().catch(() => {}); t.textContent = '❚❚'; t.ariaLabel = 'Pausar video'; } else { v.pause(); t.textContent = '▶'; t.ariaLabel = 'Reproducir video'; } }
+  else if (t.id === 'copy') navigator.clipboard.writeText($('msg').value).then(() => $('copied').hidden = false, () => { $('msg').select(); $('copied').hidden = false; $('copied').textContent = 'Selecciona el texto y cópialo.'; });
+});
+$('q').addEventListener('input', render);
+$('sort').addEventListener('change', render);
+$('msg').addEventListener('input', () => { $('wa').href = waLink($('msg').value); });
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { $('reel').pause(); $('pp').textContent = '▶'; }
+
+fetch('products.json').then(r => r.json()).then(d => {
+  P = d.map(p => ({ ...p, id: String(p.id), code: p.code === '' ? '' : Number(p.code), price: p.price || null, status: String(p.status || '') }));
+  bag = bag.filter(id => P.some(p => p.id === id && !p.status));
+  $('fCount').textContent = P.length;
+  $('fMin').textContent = money(Math.min(...P.filter(p => p.price).map(p => p.price)));
+  chips(); render(); totals();
+}).catch(() => { $('grid').innerHTML = '<p class="empty">No se pudo cargar la colección. Recarga la página.</p>'; });
+}
+</script>
+</body>
+</html>
